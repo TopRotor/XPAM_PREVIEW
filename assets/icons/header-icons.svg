@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg">
-    <!-- Крест -->
+    <!-- Крест (оставил как было) -->
     <symbol id="icon-cross" viewBox="0 0 24 24">
         <path d="M12 2v20M7 7h10M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
     </symbol>
@@ -14,19 +14,15 @@
         <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
     </symbol>
     
-    <!-- Лампа (для светлой темы) -->
-    <symbol id="icon-lamp" viewBox="0 0 24 24">
-        <path d="M7 12h10l-2-7H9l-2 7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-        <path d="M12 12v7" stroke="currentColor" stroke-width="2" />
-        <path d="M8 19h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-        <path d="M12 2v1M4.5 4.5l.7.7M19.5 4.5l-.7.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+    <!-- НОВАЯ ИКОНКА: СВЕТЛАЯ ТЕМА (Солнце с лучами, но в церковном стиле) -->
+    <!-- Или можно использовать стилизованную звезду/светильник -->
+    <symbol id="icon-light" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
     </symbol>
     
-    <!-- Свеча (для темной темы) -->
-    <symbol id="icon-candle" viewBox="0 0 24 24">
-        <path d="M12 3c-1.5 2-2 3.5-2 5a2 2 0 0 0 4 0c0-1.5-.5-3-2-5z" fill="currentColor" />
-        <path d="M12 8v2" stroke="currentColor" stroke-width="2" />
-        <rect x="9" y="10" width="6" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="2" />
-        <path d="M6 21h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+    <!-- НОВАЯ ИКОНКА: ТЕМНАЯ ТЕМА (Полумесяц со звездой или просто изящная луна) -->
+    <symbol id="icon-dark" viewBox="0 0 24 24">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
     </symbol>
 </svg>
