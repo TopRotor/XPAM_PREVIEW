@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg">
-    <!-- Крест (оставил как было) -->
+    <!-- Крест -->
     <symbol id="icon-cross" viewBox="0 0 24 24">
         <path d="M12 2v20M7 7h10M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
     </symbol>
@@ -14,15 +14,29 @@
         <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
     </symbol>
     
-    <!-- НОВАЯ ИКОНКА: СВЕТЛАЯ ТЕМА (Солнце с лучами, но в церковном стиле) -->
-    <!-- Или можно использовать стилизованную звезду/светильник -->
-    <symbol id="icon-light" viewBox="0 0 24 24">
-        <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
-        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    <!-- СВЕТЛАЯ ТЕМА: Настольная лампа (Минимализм) -->
+    <!-- Увеличенная (viewBox уменьшен для визуального масштаба) -->
+    <symbol id="icon-light" viewBox="2 2 20 20">
+        <!-- Абажур (трапеция) -->
+        <path d="M8 6h8l2 6H6l2-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+        <!-- Ножка -->
+        <path d="M12 12v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        <!-- База (цилиндр) -->
+        <rect x="9" y="18" width="6" height="3" rx="1" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <!-- Свет (лучики) -->
+        <path d="M10 14l-1 2M14 14l1 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
     </symbol>
     
-    <!-- НОВАЯ ИКОНКА: ТЕМНАЯ ТЕМА (Полумесяц со звездой или просто изящная луна) -->
-    <symbol id="icon-dark" viewBox="0 0 24 24">
-        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+    <!-- ТЕМНАЯ ТЕМА: Строгая свеча -->
+    <!-- Увеличенная (viewBox уменьшен для визуального масштаба) -->
+    <symbol id="icon-dark" viewBox="2 2 20 20">
+        <!-- Огонь -->
+        <path d="M12 3c-1 1.5-1.5 2.5-1.5 3.5a1.5 1.5 0 0 0 3 0c0-1-.5-2-1.5-3.5z" fill="currentColor" stroke="none" />
+        <!-- Фитиль -->
+        <path d="M12 6.5V9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        <!-- Тело свечи -->
+        <rect x="10" y="9" width="4" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <!-- Подсвечник -->
+        <path d="M8 20h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
     </symbol>
 </svg>
