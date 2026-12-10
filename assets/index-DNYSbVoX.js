@@ -41,7 +41,7 @@
                 <button class="theme-toggle" id="themeToggle" aria-label="Сменить тему"></button>
             </div>
         </header>
-    `;const d="./assets/icons/header-icons.svg",s=document.getElementById("navToggle");s.appendChild($(d,"icon-menu","icon-sm"));const o=document.getElementById("themeToggle"),i=a=>{o.innerHTML="";const c=a==="light"?"icon-lamp":"icon-candle";o.appendChild($(d,c,"icon-sm"))};i(e),o.addEventListener("click",()=>{const a=D();i(a)}),s.addEventListener("click",()=>{const a=document.getElementById("sidebar-root");a&&a.classList.toggle("open")})}async function _(n,t){const e=document.getElementById(n);if(!e)return;e.innerHTML=`
+    `;const d="./assets/icons/header-icons.svg",s=document.getElementById("navToggle");s.appendChild($(d,"icon-menu","icon-sm"));const o=document.getElementById("themeToggle"),i=a=>{o.innerHTML="";const c=a==="light"?"icon-light":"icon-dark";o.appendChild($(d,c,"icon-sm"))};i(e),o.addEventListener("click",()=>{const a=D();i(a)}),s.addEventListener("click",()=>{const a=document.getElementById("sidebar-root");a&&a.classList.toggle("open")})}async function _(n,t){const e=document.getElementById(n);if(!e)return;e.innerHTML=`
         <div class="next-service-card">
             <div class="next-service-header">
                 <div class="dash-title" id="dashTitle">Ближайшее богослужение</div>
