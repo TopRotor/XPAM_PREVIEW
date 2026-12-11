@@ -264,11 +264,11 @@
                 ${s.thanksText?`<p class="info-thanks">${s.thanksText}</p>`:""}
             </div>
         </div>
-    `,document.body.appendChild(e),setTimeout(()=>e.classList.add("active"),10);const n=e.querySelector(".modal-close"),o=e.querySelector(".info-btn"),d=()=>{e.classList.remove("active"),setTimeout(()=>e.remove(),300)};n.addEventListener("click",d),o.addEventListener("click",d),e.addEventListener("click",i=>{i.target===e&&d()})}const U="https://azbyka.ru/wp-json/az/v1";async function B(s,t=null){try{const e=await fetch(`${U}/${s}`);if(!e.ok)throw new Error(`HTTP ${e.status}`);const a=await e.json();return a&&a.html?a:t}catch(e){return console.warn(`[Азбука] ${s} недоступен, используем fallback`,e),t}}function q(s,t,e){setInterval(async()=>{const a=await B(s,null);a&&e(a)},t)}function Q(s,t="https://azbyka.ru"){const e=s.match(/href="([^"]+)"/);return e&&e[1]?e[1]:t}function M(s,t,e){const{label:a,modifier:n,showButton:o=!0,buttonText:d="Читать на Азбуке.ру →"}=e,i=Q(t.html,"https://azbyka.ru");s.innerHTML=`
+    `,document.body.appendChild(e),setTimeout(()=>e.classList.add("active"),10);const n=e.querySelector(".modal-close"),o=e.querySelector(".info-btn"),d=()=>{e.classList.remove("active"),setTimeout(()=>e.remove(),300)};n.addEventListener("click",d),o.addEventListener("click",d),e.addEventListener("click",i=>{i.target===e&&d()})}const U="https://azbyka.ru/wp-json/az/v1";async function B(s,t=null){try{const e=await fetch(`${U}/${s}`);if(!e.ok)throw new Error(`HTTP ${e.status}`);const a=await e.json();return a&&a.html?a:t}catch(e){return console.warn(`[Азбука] ${s} недоступен, используем fallback`,e),t}}function q(s,t,e){setInterval(async()=>{const a=await B(s,null);a&&e(a)},t)}function Q(s,t=null){if(!s)return t;const e=s.match(/href\s*=\s*["']([^"']+)["']/i);return e&&e[1]?e[1]:t}function M(s,t,e){const{label:a,modifier:n,showButton:o=!0,buttonText:d="Читать на Азбуке.ру →"}=e,i=t.link||Q(t.html,null),c=o&&!!i;s.innerHTML=`
         <div class="azbyka-widget ${n}">
             <div class="azbyka-label">${a}</div>
             <div class="azbyka-text">${t.html}</div>
-            ${o?`
+            ${c?`
                 <div class="azbyka-actions">
                     <a href="${i}" target="_blank" rel="noopener" class="azbyka-btn">
                         ${d}
