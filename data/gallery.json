@@ -1,0 +1,51 @@
+{
+  "images": [
+    {
+      "id": "church-exterior",
+      "src": "./images/about/exterior/church.jpg",
+      "title": "Храм Георгия Победоносца",
+      "alt": "Внешний вид храма",
+      "category": "exterior"
+    },
+    {
+      "id": "history-build",
+      "src": "./images/about/history/period-1.jpg",
+      "title": "История строительства",
+      "alt": "Историческая фотография храма",
+      "category": "history",
+      "placeholder": false
+    },
+    {
+      "id": "history-expansion",
+      "src": "./images/about/history/period-2.jpg",
+      "title": "Расширение · 2004–2009",
+      "alt": "Храм в период расширения",
+      "category": "history",
+      "placeholder": false
+    },
+    {
+      "id": "interior",
+      "src": "./images/about/interior/iconostasis.jpg",
+      "title": "Убранство и иконостас",
+      "alt": "Внутреннее убранство храма",
+      "category": "interior",
+      "placeholder": true
+    },
+    {
+      "id": "parish-life",
+      "src": "./images/parish_life/sunday-school.jpg",
+      "title": "Жизнь прихода",
+      "alt": "Приходская жизнь и воскресная школа",
+      "category": "parish_life",
+      "placeholder": true
+    },
+    {
+      "id": "events",
+      "src": "./images/events/pascha.jpg",
+      "title": "Праздники",
+      "alt": "Праздничные богослужения",
+      "category": "events",
+      "placeholder": true
+    }
+  ]
+}

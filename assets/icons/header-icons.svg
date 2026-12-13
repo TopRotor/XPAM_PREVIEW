@@ -14,29 +14,31 @@
         <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
     </symbol>
     
-    <!-- СВЕТЛАЯ ТЕМА: Настольная лампа (Минимализм) -->
-    <!-- Увеличенная за счет расширения границ внутри viewBox 24x24 -->
+    <!-- СВЕТЛАЯ ТЕМА: подвесная лампада с огоньком -->
     <symbol id="icon-light" viewBox="0 0 24 24">
-        <!-- Абажур (трапеция) -->
-        <path d="M6 5h12l3 8H3l3-8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-        <!-- Ножка -->
-        <path d="M12 13v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-        <!-- База (цилиндр) -->
-        <rect x="8" y="18" width="8" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.8" />
-        <!-- Свет (лучики) -->
-        <path d="M9 15l-2 2M15 15l2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+        <!-- подвес -->
+        <circle cx="12" cy="2.6" r="1.2" fill="none" stroke="currentColor" stroke-width="1.5" />
+        <path d="M12 3.8v2.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        <!-- огонёк -->
+        <path d="M12 6.4c-1 1.3-1.6 2.3-1.6 3.1a1.6 1.6 0 0 0 3.2 0c0-.8-.6-1.8-1.6-3.1z" fill="currentColor" stroke="none" />
+        <!-- чаша лампады -->
+        <path d="M6.6 11.7h10.8c0 3.4-2.4 6-5.4 6s-5.4-2.6-5.4-6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+        <!-- подвес-капелька -->
+        <path d="M12 17.7v1.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
     </symbol>
     
-    <!-- ТЕМНАЯ ТЕМА: Строгая свеча -->
-    <!-- Увеличенная за счет расширения границ внутри viewBox 24x24 -->
+    <!-- ТЁМНАЯ ТЕМА: зажжённая свеча в подсвечнике -->
     <symbol id="icon-dark" viewBox="0 0 24 24">
-        <!-- Огонь -->
-        <path d="M12 2c-1.2 1.8-2 3-2 4a2 2 0 0 0 4 0c0-1-.8-2.2-2-4z" fill="currentColor" stroke="none" />
-        <!-- Фитиль -->
-        <path d="M12 6v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-        <!-- Тело свечи -->
-        <rect x="9" y="9" width="6" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.8" />
-        <!-- Подсвечник -->
-        <path d="M7 21h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        <!-- пламя -->
+        <path d="M12 2.3c-1.5 2-2.4 3.4-2.4 4.7a2.4 2.4 0 0 0 4.8 0c0-1.3-.9-2.7-2.4-4.7z" fill="currentColor" stroke="none" />
+        <!-- фитиль -->
+        <path d="M12 7v2.1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        <!-- тело свечи -->
+        <path d="M9.1 9.1h5.8v9.2a1.5 1.5 0 0 1-1.5 1.5h-2.8a1.5 1.5 0 0 1-1.5-1.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+        <!-- капля воска -->
+        <path d="M9.1 9.1v2.4c0 .6.4 1 .9.9.5-.1.7-.6.7-1.1V9.1" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" opacity="0.65" />
+        <!-- подсвечник -->
+        <path d="M7.2 21.2h9.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        <path d="M12 19.8v1.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
     </symbol>
 </svg>
