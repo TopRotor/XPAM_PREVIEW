@@ -8,7 +8,7 @@
 // Версия приложения (синхронизировать с package.json и public/data/updates.json).
 // ВАЖНО: поднимайте APP_VERSION при каждом релизе кода (JS/CSS).
 // Для обновления ТОЛЬКО JSON (без смены версии) в networkFirst добавлен cache: 'no-cache'.
-const APP_VERSION = 'v0.3.2'; // Поднял версию для сброса старого кэша (на всякий случай)
+const APP_VERSION = 'v0.3.3'; // Поднял версию для сброса старого кэша (на всякий случай)
 
 const CACHE_NAME = `xpam-${APP_VERSION}`;
 
