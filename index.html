@@ -14,10 +14,10 @@
     <!-- PWA: файлы лежат в public/, Vite копирует их в корень dist/ -->
     <link rel="manifest" href="./manifest.json">
     <meta name="theme-color" content="#6e1e1e">
-    <link rel="icon" href="./assets/logo-R4yeh_z0.png" type="image/png">
+    <link rel="icon" href="./assets/icons/icon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
-  <script type="module" crossorigin src="./assets/index-CuEdt6gg.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DH6bfOAb.css">
+  <script type="module" crossorigin src="./assets/index-BIUtcMur.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUXB8Dik.css">
 </head>
 <body>
     <div id="app" class="app-layout">
@@ -32,10 +32,13 @@
             <section class="page-view active" id="page-home" data-view="home">
                 <div id="hero-root"></div>
                 <div class="container">
-                    <div class="home-grid">
-                        <div id="nearest-services-root"></div>
+                    <!-- Цитата дня -->
+                    <div class="section">
                         <div id="azbyka-quote-root"></div>
                     </div>
+
+                    <!-- Ближайшая служба (показывается только на мобильных) -->
+                    <div id="home-nearest-root" class="home-nearest"></div>
 
                     <!-- Азбука дня: вопрос и термин -->
                     <div class="azbyka-day">
@@ -50,27 +53,23 @@
 
             <!-- Расписание -->
             <section class="page-view" id="page-services" data-view="services">
-                <div class="page-hero">
-                    <div class="container">
-                        <div>
-                            <div class="kicker">Жизнь прихода</div>
-                            <h1>Расписание<br>богослужений</h1>
-                        </div>
-                        <p>Актуальное расписание служб, молебнов и других приходских событий.</p>
-                    </div>
+                <!-- Компактная шапка: дата + приветствие + заголовок в одном блоке -->
+                <div class="container">
+                    <header class="services-head">
+                        <div id="services-welcome-root" class="services-head-welcome"></div>
+                        <h1 class="services-head-title">Расписание богослужений</h1>
+                        <p class="services-head-lead">Актуальное расписание служб, молебнов и других приходских событий.</p>
+                    </header>
                 </div>
                 <div class="container section">
-                    <!-- Компактное приветствие для страницы расписания -->
-                    <div id="services-welcome-root"></div>
-
                     <div class="services-stack">
-                        <div id="dashboard-services-root"></div>
                         <div id="calendar-root"></div>
                     </div>
                 </div>
             </section>
 
-            <!-- Календарь -->
+            <!-- Календарь (Азбука.ру) временно скрыт: SHOW_AZBYKA_CALENDAR = false
+                 в src/utils/features.js. Разметка сохранена, чтобы легко вернуть раздел. -->
             <section class="page-view" id="page-calendar" data-view="calendar">
                 <div class="page-hero">
                     <div class="container">
@@ -108,9 +107,26 @@
                 </div>
             </section>
 
-            <!-- О храме (компонент сам рисует .container) -->
-            <section class="page-view" id="page-about" data-view="about">
-                <div id="about-root"></div>
+            <!-- Храм: справка о приходе + табы разделов -->
+            <section class="page-view" id="page-church" data-view="church">
+                <div class="container section">
+                    <!-- Вводный блок «О храме» (наполняется в churchIntro.js) -->
+                    <div class="church-intro" id="church-intro"></div>
+                    <div class="church-tabs">
+                        <button class="church-tab active" data-tab="history">История</button>
+                        <button class="church-tab" data-tab="rector">Настоятель</button>
+                        <button class="church-tab" data-tab="hierarchy">Иерархия</button>
+                        <button class="church-tab" data-tab="patron"> вмч. Георгий</button>
+                    </div>
+                    <div id="church-tab-content"></div>
+                </div>
+            </section>
+
+            <!-- Галерея (наполняется в Gallery/gallery.js) -->
+            <section class="page-view" id="page-gallery" data-view="gallery">
+                <div class="container section">
+                    <div id="gallery-root"></div>
+                </div>
             </section>
 
             <!-- Контакты -->

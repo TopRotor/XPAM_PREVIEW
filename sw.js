@@ -29,12 +29,12 @@ const CORE_ASSETS = [
   './manifest.json',
 
   // --- Иконки PWA и спрайты SVG ---
+  // header/dashboard-спрайты удалены (шапка и нижняя навигация рисуют
+  // инлайн-SVG), sidebar-спрайт не прекешируем — компонент Sidebar не подключён.
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
-  './assets/icons/header-icons.svg',
-  './assets/icons/sidebar-icons.svg',
-  './assets/icons/dashboard-icons.svg',
   './assets/icons/contacts-icons.svg',
+  './assets/icons/chram.png',
 
   // --- Картинки (public/images/...) ---
   './images/common/hero.jpg',
@@ -42,7 +42,6 @@ const CORE_ASSETS = [
 
   // --- Данные (fetch из src/app.js и компонентов) ---
   './data/schedule/2026/12.json',
-  './data/about.json',
   './data/contacts.json',
   './data/updates.json',
   './data/gallery.json',
