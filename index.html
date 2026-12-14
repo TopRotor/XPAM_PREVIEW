@@ -14,11 +14,10 @@
     <!-- PWA: файлы лежат в public/, Vite копирует их в корень dist/ -->
     <link rel="manifest" href="./manifest.json">
     <meta name="theme-color" content="#6e1e1e">
-    <!-- Фавиконка — логотип храма (logo.png в корне проекта; Vite захэширует путь при сборке) -->
     <link rel="icon" href="./assets/logo-R4yeh_z0.png" type="image/png">
     <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
-  <script type="module" crossorigin src="./assets/index-B0YEbpG0.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B0HwjU8q.css">
+  <script type="module" crossorigin src="./assets/index-xeWKVWRV.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BD3iN3sH.css">
 </head>
 <body>
     <div id="app" class="app-layout">
@@ -61,6 +60,9 @@
                     </div>
                 </div>
                 <div class="container section">
+                    <!-- Компактное приветствие для страницы расписания -->
+                    <div id="services-welcome-root"></div>
+
                     <div class="services-stack">
                         <div id="dashboard-services-root"></div>
                         <div id="calendar-root"></div>
@@ -80,6 +82,9 @@
                     </div>
                 </div>
                 <div class="container section">
+                    <!-- Компактное приветствие для страницы календаря -->
+                    <div id="calendar-welcome-root"></div>
+
                     <!-- TODO: заменить на собственный календарь, когда получим API-ключ -->
                     <section class="calendar-embed" aria-labelledby="calendar-embed-title">
                         <div class="calendar-embed-head">
