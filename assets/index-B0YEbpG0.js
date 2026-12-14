@@ -4,7 +4,7 @@
                 <a class="brand" href="#home" aria-label="На главную">
                     ${ne}
                     <span class="brand-text">
-                        <span class="brand-title">Храм Георгия<br>Победоносца<small>рп Монино</small></span>
+                        <span class="brand-title">Храм Георгия Победоносца<small>Монино</small></span>
                     </span>
                 </a>
 
