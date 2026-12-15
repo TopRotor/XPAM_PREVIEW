@@ -42,6 +42,7 @@ const CORE_ASSETS = [
 
   // --- Данные (fetch из src/app.js и компонентов) ---
   './data/schedule/2026/12.json',
+  './data/about.json',
   './data/contacts.json',
   './data/updates.json',
   './data/gallery.json',
