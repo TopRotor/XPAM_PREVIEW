@@ -16,8 +16,8 @@
     <meta name="theme-color" content="#6e1e1e">
     <link rel="icon" href="./assets/icons/icon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
-  <script type="module" crossorigin src="./assets/index-D3Gc6ogm.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BZp9a6zJ.css">
+  <script type="module" crossorigin src="./assets/index-COtovU_p.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CYUSN7I1.css">
 </head>
 <body>
     <div id="app" class="app-layout">
@@ -32,20 +32,19 @@
             <section class="page-view active" id="page-home" data-view="home">
                 <div id="hero-root"></div>
                 <div class="container">
-                    <!-- Цитата дня -->
-                    <div class="section">
-                        <div id="azbyka-quote-root"></div>
-                    </div>
+                    <div class="home-day-layout">
+                        <!-- Ближайшая служба (показывается только на мобильных) -->
+                        <div id="home-nearest-root" class="home-nearest"></div>
 
-                    <!-- Ближайшая служба (показывается только на мобильных) -->
-                    <div id="home-nearest-root" class="home-nearest"></div>
-
-                    <!-- Азбука дня: вопрос и термин -->
-                    <div class="azbyka-day">
-                        <div class="kicker">Азбука дня</div>
-                        <div class="azbyka-day-grid">
-                            <div id="azbyka-question-root"></div>
-                            <div id="azbyka-term-root"></div>
+                        <!-- Азбука дня: святые слева, цитата/вопрос/термин справа -->
+                        <div class="azbyka-day">
+                            <div class="kicker">Азбука дня</div>
+                            <div class="azbyka-day-grid">
+                                <div id="azbyka-saints-root" class="azbyka-saints"></div>
+                                <div id="azbyka-quote-root"></div>
+                                <div id="azbyka-question-root"></div>
+                                <div id="azbyka-term-root"></div>
+                            </div>
                         </div>
                     </div>
                 </div>
