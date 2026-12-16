@@ -5,7 +5,7 @@
 // БЕЗ обработки (не бандлит и не хеширует имя). Поэтому:
 //   • он всегда доступен по адресу <scope>sw.js;
 //   • его scope совпадает с каталогом сайта (работает и в подпапке
-//     https://user.github.io/<repo>/, и на кастомном домене из CNAME);
+//     https://user.github.io/<repo>/, и в корне обычного хостинга);
 //   • пути ниже — ОТНОСИТЕЛЬНО scope, а не относительно src/.
 // В списке кэша только то, что реально существует в dist/.
 // Хешированные бандлы (assets/index-*.js / *.css) в CORE_ASSETS не перечислить —
@@ -45,10 +45,13 @@ const CORE_ASSETS = [
   './data/about.json',
   './data/contacts.json',
   './data/updates.json',
+  // gallery.json генерирует Vite-плагин scripts/galleryManifest.js при сборке
   './data/gallery.json',
   './data/history.json',
   './data/announcements.json',
   './data/clergy.json',
+  './data/patron.json',
+  './data/hierarchy.json',
   './data/news/2026/index.json'
 ];
 
